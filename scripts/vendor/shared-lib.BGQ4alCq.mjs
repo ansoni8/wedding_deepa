@@ -28098,11 +28098,11 @@ function Wd() {
 }
 function Gd(e, t) {
   return {
-    description: `You are cordially invited to the royal wedding of Aria & Kabir at City Palace, Udaipur — 12 to 15 February 2027. Open the invitation, see the festivities and kindly RSVP.`,
+    description: `You are cordially invited to the royal wedding of Pratibha & Aman at Silver Spoons, Vasundhara 15 February 2027. Open the invitation, see the festivities and kindly RSVP.`,
     favicon: `https://framerusercontent.com/assets/hpVPw8erbe9G7TbgMblYooZMUvs.webp`,
     robots: `max-image-preview:large`,
     socialImage: `https://framerusercontent.com/assets/dTqPaREZgyaDR2UJbRIsDT3pk9Y.webp`,
-    title: `Nimantran - Royal Wedding Invitation Template`,
+    title: `Pratibha & Aman Wedding Invitation`,
   };
 }
 function Kd() {
@@ -28385,7 +28385,7 @@ function Kf() {
                               date: `Monday · 15 February 2027`,
                               endColor: `rgb(46, 7, 16)`,
                               eyebrow: `You are cordially invited`,
-                              family: `श्रीमती फुलवती एवं स्व. श्री रामचन्दर अपनी सुपौत्री के विवाह समारोह के शुभ अवसर पर जिसम आपकी उपस्थिति अपरिहार्य है,
+                              family: `श्रीमती फुलवती एवं स्व. श्री रामचन्दर अपनी सुपौत्री के विवाह समारोह के शुभ अवसर पर जिसमें आपकी उपस्थिति अपरिहार्य है,
 
 वर - कन्या को अपने आर्शिवाद से अभिसिंचित कर हमें कृतार्थ करे | `,
                               flap: jf(
@@ -28435,7 +28435,7 @@ Aman`,
                               ),
                               preview: 0,
                               style: { height: `100%`, width: `100%` },
-                              venue: `SILVER SPOONS · VAISHALI`,
+                              venue: `SILVER SPOONS · VASUNDHARA`,
                               width: `100%`,
                             }),
                           }),
@@ -28467,7 +28467,7 @@ Aman`,
                               preview: 0.85,
                               style: { height: `100%`, width: `100%` },
                               together: `श्रीमती शशिकला सोनी एवं श्री राम जग सोनी तथा श्रीमती राधा रानी एवं स्व. श्री दिनेश कुमार के आशीर्वाद से, हम सादर आमंत्रित करते हैं—`,
-                              venue: `SILVER SPOONS · VAISHALI`,
+                              venue: `SILVER SPOONS · VASUNDHARA`,
                               width: `100%`,
                             }),
                           }),
@@ -28657,7 +28657,7 @@ Aman`,
                                   {
                                     desc: `शाही महल के द्वार — वर का शाही बारात के साथ भव्य आगमन। आइए, जश्न और नृत्य में शामिल हों!
 
-सिल्वर स्पून्स बैंक्वेट ।`,
+सिल्वर स्पून्स बैंक्वेट।`,
                                     hindi: `बारात`,
                                     id: `default-item-4`,
                                     name: `Baraat`,
@@ -29158,7 +29158,7 @@ Aman`,
                                           className: `framer-1rwk3yq`,
                                           "data-framer-name": `Phone Input`,
                                           inputName: `phone`,
-                                          placeholder: `9415155848`,
+                                          placeholder: `8383874410`,
                                           type: `tel`,
                                         }),
                                       }),
@@ -29668,7 +29668,7 @@ function Qf() {
     ((Jf = [
       {
         code: (e, t) =>
-          `<script type="application/ld+json">{"@context":"https://schema.org","@type":"Event","name":"Wedding of Aria & Kabir","startDate":"2027-02-14T19:30:00+05:30","endDate":"2027-02-15T23:30:00+05:30","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","image":["https://framerusercontent.com/images/zzInpHH8LV112hXsJzqDheOEjU.webp"],"description":"A royal Rajputana wedding celebration at City Palace, Udaipur.","location":{"@type":"Place","name":"City Palace, Udaipur","address":{"@type":"PostalAddress","streetAddress":"City Palace Complex, Old City","addressLocality":"Udaipur","addressRegion":"Rajasthan","postalCode":"313001","addressCountry":"IN"}},"organizer":{"@type":"Organization","name":"The Rathore & Shekhawat families"}}<\/script>`,
+          `<script type="application/ld+json">{"@context":"https://schema.org","@type":"Event","name":"Wedding of Pratibha & Aman","startDate":"2027-02-14T19:30:00+05:30","endDate":"2027-02-15T23:30:00+05:30","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","image":["https://framerusercontent.com/images/zzInpHH8LV112hXsJzqDheOEjU.webp"],"description":"A royal Rajputana wedding celebration at City Palace, Udaipur.","location":{"@type":"Place","name":"City Palace, Udaipur","address":{"@type":"PostalAddress","streetAddress":"City Palace Complex, Old City","addressLocality":"Udaipur","addressRegion":"Rajasthan","postalCode":"313001","addressCountry":"IN"}},"organizer":{"@type":"Organization","name":"The Rathore & Shekhawat families"}}<\/script>`,
         id: `eJ_6kpfVr`,
         loadMode: `once`,
         name: `Event Structured Data`,
