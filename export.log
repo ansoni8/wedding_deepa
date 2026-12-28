@@ -1,0 +1,50 @@
+[06:09:21] [info] Source   : [4mhttps://fluid-talk-043710.framer.app[24m
+[06:09:21] [info] Output   : [38;2;250;178;131m/Users/anandsoni/weeding invitation/FramerExport/framer-fluid-talk-043710-sharp-bundle-3pzb[39m
+[06:09:21] [info] Platform : [38;2;250;178;131mFramer[39m
+[06:09:21] [info] DPR      : [38;2;250;178;131m1[39m
+[06:09:21] [info] Subpages : [38;2;128;128;128mdisabled (pass --subpages to crawl the whole site)[39m
+[06:09:21] [log] Output directory structure created
+[06:09:21] [log] Fetching SSR HTML from https://fluid-talk-043710.framer.app
+[06:09:22] [ok] SSR HTML fetched (197.5 KB)
+[06:09:22] [log] Launching headless Chromium...
+[06:09:24] [ok] Chromium launched
+[06:09:24] [log] Stealth hardening applied (Chrome 148.0.7778.97)
+[06:09:24] [log] Viewport set to 1440x900 at 1x DPR
+[06:09:24] [log] Blocking 8 tracking domains:
+[06:09:24] [log]   - sentry.io
+[06:09:24] [log]   - www.googletagmanager.com
+[06:09:24] [log]   - connect.facebook.net
+[06:09:24] [log]   - stats.g.doubleclick.net
+[06:09:24] [log]   - google-analytics.com
+[06:09:24] [log]   - events.framer.com
+[06:09:24] [log]   - api.framer.com
+[06:09:24] [log]   - collect.frameranalytics.com
+[06:09:24] [log] Network interception enabled
+[06:09:24] [info] Navigating to https://fluid-talk-043710.framer.app
+[06:09:25] [ok] Document loaded; waiting for page content and resources
+[06:09:25] [log] Intercepted 12 resources, blocked 0 tracking requests, skipped 0 platform assets
+[06:09:25] [log] Checking DOM-based platform detection...
+[06:09:26] [log] Hydration content found: #main
+[06:09:35] [log] Waiting for font layout and response bodies
+[06:09:35] [log] Resources settled
+[06:09:35] [log] Captured HTML and CSSOM (217.6 KB)
+[06:09:35] [ok] Captured 477 network resources total
+[06:09:35] [log]   CSS: 2 | JS: 439 | Images: 27 | Fonts: 8
+[06:09:36] [log] Browser closed
+[06:09:36] [ok] Queued 33 resource(s) declared in HTML but never requested
+[06:09:36] [log] Starting download of 510 assets and their CSS/HTML dependencies
+[06:09:38] [ok] Downloads complete: 782 succeeded, 476 from cache
+[06:09:38] [ok] Lazy-loaded chunks resolved: 2
+[06:09:38] [log] Starting HTML post-processing...
+[06:09:38] [log] HTML size: 217.6 KB
+[06:09:39] [ok] Index HTML pipeline complete
+[06:09:44] [log] Rewrote URLs in 343 JS/CSS files
+[06:09:44] [log] Rewrote resources in 1 embedded HTML documents
+[06:09:44] [ok] Captured asset URLs rewritten to local paths
+[06:09:59] [ok] Formatted 441/441 JS/MJS files
+[06:09:59] [log] Writing index.html (297.9 KB)...
+[06:09:59] [ok] index.html written
+[06:09:59] [log] serve.js written
+[06:09:59] [log] package.json written for serve.js
+[06:09:59] [ok] Output build complete
+[06:09:59] [ok] Export complete!
